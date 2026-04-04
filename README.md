@@ -48,7 +48,7 @@
 <a href="https://www.leetcode.com/saransh_1234_">
   <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
-<a href="mailto:bhardwajsaransh08@gmail.com">
+<a href="bhardwajsaransh08@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
