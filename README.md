@@ -17,15 +17,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saransh-debug&show_icons=true&theme=dracula&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=saransh-debug&layout=compact&theme=dracula" height="150" />
-</div>
-
----
-
 ### 🛠️ Languages & Tools
 
 <div align="center">
@@ -48,7 +39,7 @@
 ### 🔗 Connect with Me
 
 <p align="center">
-<a href="https://linkedin.com/in/saransh-bhardwaj">
+<a href="https://www.linkedin.com/in/saransh-bhardwaj-72a220322/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://stackoverflow.com/users/saransh-bhardwaj">
